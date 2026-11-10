@@ -48,25 +48,6 @@ Também direciono meus estudos para o desenvolvimento de software, explorando te
 - 🎓 **Pós-graduação em Desenvolvimento Back-end** — 2025
 - 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas** — 2023
 
-
----
-
-### 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=MathOli-Dev&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-    alt="Estatísticas do GitHub"
-  />
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathOli-Dev&theme=tokyonight&layout=compact&langs_count=8&locale=pt-br"
-    alt="Linguagens mais utilizadas"
-  />
-</p>
----
-
 ### 📫 Contato
 
 <p align="left">
