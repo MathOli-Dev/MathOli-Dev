@@ -3,7 +3,7 @@
 
 **`Desenvolvedor Back-end | Analista de Suporte N2 | Analista de Sistemas`**
 
-Olá! Me chamo Matheus Oliveira, sou profissional de TI com mais de 8 anos de experiência em suporte técnico, infraestrutura, redes e gestão de equipes. Sou formado em Análise e Desenvolvimento de Sistemas e possuo pós-graduações em Desenvolvimento Back-end e Desenvolvimento Web Full Stack.
+Olá! Me chamo Matheus Oliveira, sou profissional de TI com mais de 9 anos de experiência em suporte técnico, infraestrutura, redes e gestão de equipes. Sou formado em Análise e Desenvolvimento de Sistemas e possuo pós-graduações em Desenvolvimento Back-end e Desenvolvimento Web Full Stack.
 
 Atualmente, atuo como Técnico de Suporte N2 em um projeto de TI da Receita Federal do Brasil, trabalhando com diagnóstico e resolução de incidentes, administração de sistemas operacionais, infraestrutura e suporte técnico.
 
